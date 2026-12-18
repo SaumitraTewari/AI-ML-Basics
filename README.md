@@ -1,1 +1,1 @@
-# From-Scratch
+# AI-ML-Basics
